@@ -1,0 +1,14 @@
+/home/matheusnote/Documentos/WorkSpace/FundamentosC#/bin/Debug/net8.0/FundamentosC#
+/home/matheusnote/Documentos/WorkSpace/FundamentosC#/bin/Debug/net8.0/FundamentosC#.deps.json
+/home/matheusnote/Documentos/WorkSpace/FundamentosC#/bin/Debug/net8.0/FundamentosC#.runtimeconfig.json
+/home/matheusnote/Documentos/WorkSpace/FundamentosC#/bin/Debug/net8.0/FundamentosC#.dll
+/home/matheusnote/Documentos/WorkSpace/FundamentosC#/bin/Debug/net8.0/FundamentosC#.pdb
+/home/matheusnote/Documentos/WorkSpace/FundamentosC#/obj/Debug/net8.0/FundamentosC#.GeneratedMSBuildEditorConfig.editorconfig
+/home/matheusnote/Documentos/WorkSpace/FundamentosC#/obj/Debug/net8.0/FundamentosC#.AssemblyInfoInputs.cache
+/home/matheusnote/Documentos/WorkSpace/FundamentosC#/obj/Debug/net8.0/FundamentosC#.AssemblyInfo.cs
+/home/matheusnote/Documentos/WorkSpace/FundamentosC#/obj/Debug/net8.0/FundamentosC#.csproj.CoreCompileInputs.cache
+/home/matheusnote/Documentos/WorkSpace/FundamentosC#/obj/Debug/net8.0/FundamentosC#.dll
+/home/matheusnote/Documentos/WorkSpace/FundamentosC#/obj/Debug/net8.0/refint/FundamentosC#.dll
+/home/matheusnote/Documentos/WorkSpace/FundamentosC#/obj/Debug/net8.0/FundamentosC#.pdb
+/home/matheusnote/Documentos/WorkSpace/FundamentosC#/obj/Debug/net8.0/FundamentosC#.genruntimeconfig.cache
+/home/matheusnote/Documentos/WorkSpace/FundamentosC#/obj/Debug/net8.0/ref/FundamentosC#.dll
