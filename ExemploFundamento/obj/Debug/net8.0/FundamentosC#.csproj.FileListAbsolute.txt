@@ -12,3 +12,4 @@
 /home/matheusnote/Documentos/WorkSpace/FundamentosC#/obj/Debug/net8.0/FundamentosC#.pdb
 /home/matheusnote/Documentos/WorkSpace/FundamentosC#/obj/Debug/net8.0/FundamentosC#.genruntimeconfig.cache
 /home/matheusnote/Documentos/WorkSpace/FundamentosC#/obj/Debug/net8.0/ref/FundamentosC#.dll
+/home/matheusnote/Documentos/WorkSpace/FundamentosC#/obj/Debug/net8.0/FundamentosC#.sourcelink.json

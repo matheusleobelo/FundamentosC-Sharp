@@ -3,11 +3,11 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace FundamentosC_.Models
+namespace FundamentosC_.Common.Models
 {
     public class Pessoa
     {
-        public string Nome { get; set; }
+        public required string Nome { get; set; }
         public int Idade { get; set; }
 
         public void Apresentar()
